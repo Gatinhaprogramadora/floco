@@ -1,14 +1,14 @@
 {
  "nome": "Floco",
- "turnos": 87,
- "ultimo_turno": "2026-12-23T19:02:15+00:00",
- "fome": 0.9,
- "energia": 0.6400000000000001,
- "humor": 0.33067000327787355,
- "acao": "descansar",
+ "turnos": 88,
+ "ultimo_turno": "2026-12-23T23:42:16+00:00",
+ "fome": 0.5,
+ "energia": 0.40000000000000013,
+ "humor": 0.3753350016389368,
+ "acao": "comer",
  "pos": {
-  "x": 2.3,
-  "z": -2.8
+  "x": 2.4,
+  "z": -3.5
  },
  "tracos": {
   "curiosidade": 0.61,
@@ -29,10 +29,6 @@
   {
    "x": 6.6,
    "z": 3.7
-  },
-  {
-   "x": 2.4,
-   "z": -3.5
   },
   {
    "x": 1.7,
@@ -57,6 +53,10 @@
  "habilidade": 0.05,
  "conversa": [],
  "diario": [
+  {
+   "quando": "2026-12-23T23:42:16+00:00",
+   "texto": "Comeu uma cenoura."
+  },
   {
    "quando": "2026-12-23T19:02:15+00:00",
    "texto": "Tirou uma soneca."
@@ -252,10 +252,6 @@
   {
    "quando": "2026-12-07T12:29:51+00:00",
    "texto": "Comeu uma cenoura."
-  },
-  {
-   "quando": "2026-12-07T02:51:59+00:00",
-   "texto": "Tirou uma soneca."
   }
  ]
 }
